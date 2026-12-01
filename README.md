@@ -51,7 +51,7 @@ iobroker add lametric
   Placeholder for the next version (at the beginning of the line):
   ### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS**
+### 6.1.0 (2026-12-01)
 
 * (ioBroker-Bot) Adapter requires admin >= 7.8.23 now
 * (@klein0r) Updated LaMetric firmware version recommendation to 2.3.11 (3.2.8)
@@ -75,11 +75,6 @@ iobroker add lametric
 ### 4.2.0 (2025-08-15)
 
 * (@klein0r) Updated LaMetric firmware version recommendation to 2.3.9 (3.2.4)
-
-### 4.1.0 (2025-07-09)
-
-* (@klein0r) Allow icons with placeholders in config (improved validation)
-* (@klein0r) Updated LaMetric firmware version recommendation to 2.3.9 (3.2.3)
 
 [Older changelogs can be found there](CHANGELOG_OLD.md)
 

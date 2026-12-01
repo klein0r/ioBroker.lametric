@@ -1,4 +1,9 @@
 # Older changes
+## 4.1.0 (2025-07-09)
+
+* (@klein0r) Allow icons with placeholders in config (improved validation)
+* (@klein0r) Updated LaMetric firmware version recommendation to 2.3.9 (3.2.3)
+
 ## 4.0.0 (2025-04-08)
 
 NodeJS >= 20.x and js-controller >= 6 is required

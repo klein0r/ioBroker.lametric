@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "lametric",
-    "version": "6.0.1",
+    "version": "6.1.0",
     "news": {
+      "6.1.0": {
+        "en": "Adapter requires admin >= 7.8.23 now\nUpdated LaMetric firmware version recommendation to 2.3.11 (3.2.8)",
+        "de": "Adapter benötigt jetzt admin >= 7.8.23\nLaMetric Firmware-Empfehlung auf 2.3.11 (3.2.8) aktualisiert",
+        "ru": "Для адаптера теперь требуется администратор >= 7.8.23\nРекомендация по версии прошивки LaMetric обновлена до 2.3.11 (3.2.8)",
+        "pt": "Adapter exige admin >= 7.8.23 agora\nVersão atualizada do firmware LaMetric para 2.3.11 (3.2.8)",
+        "nl": "Adapter vereist nu admin >= 7.8.23\nDe aanbeveling voor de firmwareversie van LaMetric is bijgewerkt naar 2.3.11 (3.2.8)",
+        "fr": "Adapter nécessite admin >= 7.8.23\nRecommandation du firmware LaMetric mise à jour vers 2.3.11 (3.2.8)",
+        "it": "Adapter richiede admin >= 7.8.23 ora\nVersione firmware LaMetric aggiornata alla 2.3.11 (3.2.8)",
+        "es": "El adaptador necesita admin >= 7.8.23 ahora\nSe actualizó la recomendación de la versión del firmware de LaMetric a 2.3.11 (3.2.8)",
+        "pl": "Adapter wymaga administratora >= 7.8.23 teraz\nZaktualizowano zalecenie dotyczące wersji oprogramowania układowego LaMetric do wersji 2.3.11 (3.2.8)",
+        "uk": "Адаптер вимагає адміністратора >= 7.8.23 зараз\nОновлена рекомендація версії прошивки LaMetric до 2.3.11 (3.2.8)",
+        "zh-cn": "适配器现在需要管理员 >= 7.8.23\n将 LaMetric 固件版本建议更新为 2.3.11 (3.2.8)"
+      },
       "6.0.1": {
         "en": "Updated LaMetric firmware version recommendation to 2.3.9 (3.2.7)",
         "de": "Aktualisierte LaMetric-Firmware-Versionsempfehlung auf 2.3.9 (3.2.7)",
@@ -80,19 +93,6 @@
         "pl": "NodeJS > = 20 x i kontroler js- > = 6 jest wymagane\n\n* Aktualizacja rekomendacji LaMetric firmware wersja do 2.3.9 (3.1.4)",
         "uk": "NodeJS >= 20.x та js-controller >= 6 обов'язковий\n\n* Оновлено рекомендацію прошивки LaMetric до 2.3.9 (3.1.4)",
         "zh-cn": "节点JS20x和js控制器QQ 需要6个\n\n* 更新后的实验室固件版建议为2.3.9(3.1.4)"
-      },
-      "3.4.1": {
-        "en": "Limit frame duration to 10 seconds (limited by LaMetric)",
-        "de": "Rahmendauer auf 10 Sekunden (begrenzt durch LaMetric)",
-        "ru": "Ограничение рамы до 10 секунд (ограничено LaMetric)",
-        "pt": "Limitar a duração do quadro a 10 segundos (limitado por LaMetric)",
-        "nl": "Beperk frame duur tot 10 seconden (beperkt door LaMetric)",
-        "fr": "Limiter la durée du cadre à 10 secondes (limitée par LaMetric)",
-        "it": "Durata della cornice di limite a 10 secondi (limitata da LaMetric)",
-        "es": "Duración límite del marco a 10 segundos (limitado por LaMetric)",
-        "pl": "Ograniczenie czasu trwania ramki do 10 sekund (ograniczone przez LaMetric)",
-        "uk": "Тривалість ліміту до 10 секунд (обмежена LaMetric)",
-        "zh-cn": "将帧长度限制为 10 秒( 受 LaMetric 限制)"
       }
     },
     "titleLang": {
