@@ -54,6 +54,12 @@ iobroker add lametric
 ### **WORK IN PROGRESS**
 
 * (@hwiedermann) Log "Device not reachable" at debug level on repeated failures while the device stays offline (#397)
+* (@GermanBluefox) Added the message "help": a description of all messages for AI agents (e.g. pi-agent), and common.supportedMessages.help
+
+### 6.1.0 (2026-12-01)
+
+* (ioBroker-Bot) Adapter requires admin >= 7.8.23 now
+* (@klein0r) Updated LaMetric firmware version recommendation to 2.3.11 (3.2.8)
 
 ### 6.0.1 (2026-08-04)
 
@@ -74,11 +80,6 @@ iobroker add lametric
 ### 4.2.0 (2025-08-15)
 
 * (@klein0r) Updated LaMetric firmware version recommendation to 2.3.9 (3.2.4)
-
-### 4.1.0 (2025-07-09)
-
-* (@klein0r) Allow icons with placeholders in config (improved validation)
-* (@klein0r) Updated LaMetric firmware version recommendation to 2.3.9 (3.2.3)
 
 [Older changelogs can be found there](CHANGELOG_OLD.md)
 
